@@ -1,0 +1,11 @@
+这个勾8 Hugging Face网站，我直接在代码中连接你，不行，网络原因；我去官网下载，不行，没法一下下载下来。
+要么用git，要么用python自带的库，后者的步骤是：
+0.安装库
+pip install huggingface_hub
+
+1.如果本地没有部署模型的话，请用huggingface的镜像网址
+set HF_ENDPOINT=https://hf-mirror.com(Windows)
+export HF_ENDPOINT="https://hf-mirror.com"(Linux)
+
+2.huggingface-cli download 模型名 --local-dir 下载到的本地地址
+huggingface-cli download minishlab/potion-base-8M --local-dir potion-base-8M
